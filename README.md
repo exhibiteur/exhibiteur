@@ -1,6 +1,4 @@
 ## Hi there 👋
-
-<!--
 **exhibiteur/exhibiteur** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
@@ -12,4 +10,3 @@ Here are some ideas to get you started:
 - 💬 Ask me about the trade show and exhibit industry
 - 📫 How to reach me: aaron@exhibiteur.com, www.exhibiteur.com
 - ⚡ Fun fact: Everything I have learned that I use in my business was learned through on the job experience and personal education (Youtube, websites, etc.). I have no formal education outside of high school where I only obtained a GED.
--->
